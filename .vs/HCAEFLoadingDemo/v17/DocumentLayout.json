@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|c:\\nikitha edulakanti projects\\hcaefloadingdemo\\pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|c:\\nikitha edulakanti projects\\hcaefloadingdemo\\pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|c:\\nikitha edulakanti projects\\hcaefloadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|c:\\nikitha edulakanti projects\\hcaefloadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|c:\\nikitha edulakanti projects\\hcaefloadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|solutionrelative:data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|c:\\nikitha edulakanti projects\\hcaefloadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|solutionrelative:models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|c:\\nikitha edulakanti projects\\hcaefloadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2874ECE3-0CB6-4C52-A7FC-ECAE9B36827E}|HCAEFLoadingDemo.csproj|solutionrelative:models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadingDemo.cshtml.cs",
+              "DocumentMoniker": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml.cs",
+              "ToolTip": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:25:21.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadingDemo.cshtml",
+              "DocumentMoniker": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml",
+              "ToolTip": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T06:24:23.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:22:15.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T06:21:18.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HCADbContext.cs",
+              "DocumentMoniker": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HCADbContext.cs",
+              "ToolTip": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeToolTip": "Data\\HCADbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:18:54.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "Models\\Shift.cs",
+              "ToolTip": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeToolTip": "Models\\Shift.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:16:27.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Nurse.cs",
+              "DocumentMoniker": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeDocumentMoniker": "Models\\Nurse.cs",
+              "ToolTip": "C:\\NIKITHA EDULAKANTI PROJECTS\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeToolTip": "Models\\Nurse.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:14:42.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
